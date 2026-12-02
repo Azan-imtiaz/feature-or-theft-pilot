@@ -1,0 +1,359 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "sendAll",
+            "source_mapping": {
+              "start": 272,
+              "length": 97,
+              "filename_relative": "V1_NoGuard.sol",
+              "filename_absolute": "slither-name-test/V1_NoGuard.sol",
+              "filename_short": "V1_NoGuard.sol",
+              "is_dependency": false,
+              "lines": [
+                10,
+                11,
+                12
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "V1_NoGuard",
+                "source_mapping": {
+                  "start": 108,
+                  "length": 534,
+                  "filename_relative": "V1_NoGuard.sol",
+                  "filename_absolute": "slither-name-test/V1_NoGuard.sol",
+                  "filename_short": "V1_NoGuard.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "sendAll(address)"
+            }
+          },
+          {
+            "type": "node",
+            "name": "to.transfer(address(this).balance)",
+            "source_mapping": {
+              "start": 328,
+              "length": 34,
+              "filename_relative": "V1_NoGuard.sol",
+              "filename_absolute": "slither-name-test/V1_NoGuard.sol",
+              "filename_short": "V1_NoGuard.sol",
+              "is_dependency": false,
+              "lines": [
+                11
+              ],
+              "starting_column": 9,
+              "ending_column": 43
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "sendAll",
+                "source_mapping": {
+                  "start": 272,
+                  "length": 97,
+                  "filename_relative": "V1_NoGuard.sol",
+                  "filename_absolute": "slither-name-test/V1_NoGuard.sol",
+                  "filename_short": "V1_NoGuard.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    10,
+                    11,
+                    12
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "V1_NoGuard",
+                    "source_mapping": {
+                      "start": 108,
+                      "length": 534,
+                      "filename_relative": "V1_NoGuard.sol",
+                      "filename_absolute": "slither-name-test/V1_NoGuard.sol",
+                      "filename_short": "V1_NoGuard.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "sendAll(address)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "V1_NoGuard.sendAll(address) (V1_NoGuard.sol#10-12) sends eth to arbitrary user\n\tDangerous calls:\n\t- to.transfer(address(this).balance) (V1_NoGuard.sol#11)\n",
+        "markdown": "[V1_NoGuard.sendAll(address)](V1_NoGuard.sol#L10-L12) sends eth to arbitrary user\n\tDangerous calls:\n\t- [to.transfer(address(this).balance)](V1_NoGuard.sol#L11)\n",
+        "first_markdown_element": "V1_NoGuard.sol#L10-L12",
+        "id": "f0fec9d411860189464cc27e3dd58b54bf32792e909d1061cc0e14b8cdcc60e9",
+        "check": "arbitrary-send-eth",
+        "impact": "High",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#functions-that-send-ether-to-arbitrary-destinations"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "kill",
+            "source_mapping": {
+              "start": 374,
+              "length": 76,
+              "filename_relative": "V1_NoGuard.sol",
+              "filename_absolute": "slither-name-test/V1_NoGuard.sol",
+              "filename_short": "V1_NoGuard.sol",
+              "is_dependency": false,
+              "lines": [
+                13,
+                14,
+                15
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "V1_NoGuard",
+                "source_mapping": {
+                  "start": 108,
+                  "length": 534,
+                  "filename_relative": "V1_NoGuard.sol",
+                  "filename_absolute": "slither-name-test/V1_NoGuard.sol",
+                  "filename_short": "V1_NoGuard.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "kill(address)"
+            }
+          }
+        ],
+        "description": "V1_NoGuard.kill(address) (V1_NoGuard.sol#13-15) allows anyone to destruct the contract\n",
+        "markdown": "[V1_NoGuard.kill(address)](V1_NoGuard.sol#L13-L15) allows anyone to destruct the contract\n",
+        "first_markdown_element": "V1_NoGuard.sol#L13-L15",
+        "id": "80f2c62616481c52f8b0d218fdf092e2f0388de1a48678302450a80331921041",
+        "check": "suicidal",
+        "impact": "High",
+        "confidence": "High",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#suicidal"
+      },
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "run",
+            "source_mapping": {
+              "start": 455,
+              "length": 151,
+              "filename_relative": "V1_NoGuard.sol",
+              "filename_absolute": "slither-name-test/V1_NoGuard.sol",
+              "filename_short": "V1_NoGuard.sol",
+              "is_dependency": false,
+              "lines": [
+                16,
+                17,
+                18,
+                19
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "V1_NoGuard",
+                "source_mapping": {
+                  "start": 108,
+                  "length": 534,
+                  "filename_relative": "V1_NoGuard.sol",
+                  "filename_absolute": "slither-name-test/V1_NoGuard.sol",
+                  "filename_short": "V1_NoGuard.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "run(address,bytes)"
+            }
+          },
+          {
+            "type": "node",
+            "name": "(ok,None) = target.delegatecall(data)",
+            "source_mapping": {
+              "start": 524,
+              "length": 39,
+              "filename_relative": "V1_NoGuard.sol",
+              "filename_absolute": "slither-name-test/V1_NoGuard.sol",
+              "filename_short": "V1_NoGuard.sol",
+              "is_dependency": false,
+              "lines": [
+                17
+              ],
+              "starting_column": 9,
+              "ending_column": 48
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "run",
+                "source_mapping": {
+                  "start": 455,
+                  "length": 151,
+                  "filename_relative": "V1_NoGuard.sol",
+                  "filename_absolute": "slither-name-test/V1_NoGuard.sol",
+                  "filename_short": "V1_NoGuard.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    16,
+                    17,
+                    18,
+                    19
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "V1_NoGuard",
+                    "source_mapping": {
+                      "start": 108,
+                      "length": 534,
+                      "filename_relative": "V1_NoGuard.sol",
+                      "filename_absolute": "slither-name-test/V1_NoGuard.sol",
+                      "filename_short": "V1_NoGuard.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "run(address,bytes)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "V1_NoGuard.run(address,bytes) (V1_NoGuard.sol#16-19) uses delegatecall to a input-controlled function id\n\t- (ok,None) = target.delegatecall(data) (V1_NoGuard.sol#17)\n",
+        "markdown": "[V1_NoGuard.run(address,bytes)](V1_NoGuard.sol#L16-L19) uses delegatecall to a input-controlled function id\n\t- [(ok,None) = target.delegatecall(data)](V1_NoGuard.sol#L17)\n",
+        "first_markdown_element": "V1_NoGuard.sol#L16-L19",
+        "id": "4e7a257c964b8c86bc8e4ea8cd0001553114e0d114c1fc5d22db0172fc1670e4",
+        "check": "controlled-delegatecall",
+        "impact": "High",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#controlled-delegatecall"
+      }
+    ]
+  }
+}

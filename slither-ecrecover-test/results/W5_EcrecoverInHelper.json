@@ -1,0 +1,147 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "payout",
+            "source_mapping": {
+              "start": 520,
+              "length": 168,
+              "filename_relative": "W5_EcrecoverInHelper.sol",
+              "filename_absolute": "slither-ecrecover-test/W5_EcrecoverInHelper.sol",
+              "filename_short": "W5_EcrecoverInHelper.sol",
+              "is_dependency": false,
+              "lines": [
+                15,
+                16,
+                17,
+                18
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "W5_EcrecoverInHelper",
+                "source_mapping": {
+                  "start": 108,
+                  "length": 582,
+                  "filename_relative": "W5_EcrecoverInHelper.sol",
+                  "filename_absolute": "slither-ecrecover-test/W5_EcrecoverInHelper.sol",
+                  "filename_short": "W5_EcrecoverInHelper.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "payout(address,bytes32,uint8,bytes32,bytes32)"
+            }
+          },
+          {
+            "type": "node",
+            "name": "to.transfer(address(this).balance)",
+            "source_mapping": {
+              "start": 647,
+              "length": 34,
+              "filename_relative": "W5_EcrecoverInHelper.sol",
+              "filename_absolute": "slither-ecrecover-test/W5_EcrecoverInHelper.sol",
+              "filename_short": "W5_EcrecoverInHelper.sol",
+              "is_dependency": false,
+              "lines": [
+                17
+              ],
+              "starting_column": 9,
+              "ending_column": 43
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "payout",
+                "source_mapping": {
+                  "start": 520,
+                  "length": 168,
+                  "filename_relative": "W5_EcrecoverInHelper.sol",
+                  "filename_absolute": "slither-ecrecover-test/W5_EcrecoverInHelper.sol",
+                  "filename_short": "W5_EcrecoverInHelper.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    15,
+                    16,
+                    17,
+                    18
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "W5_EcrecoverInHelper",
+                    "source_mapping": {
+                      "start": 108,
+                      "length": 582,
+                      "filename_relative": "W5_EcrecoverInHelper.sol",
+                      "filename_absolute": "slither-ecrecover-test/W5_EcrecoverInHelper.sol",
+                      "filename_short": "W5_EcrecoverInHelper.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "payout(address,bytes32,uint8,bytes32,bytes32)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "W5_EcrecoverInHelper.payout(address,bytes32,uint8,bytes32,bytes32) (W5_EcrecoverInHelper.sol#15-18) sends eth to arbitrary user\n\tDangerous calls:\n\t- to.transfer(address(this).balance) (W5_EcrecoverInHelper.sol#17)\n",
+        "markdown": "[W5_EcrecoverInHelper.payout(address,bytes32,uint8,bytes32,bytes32)](W5_EcrecoverInHelper.sol#L15-L18) sends eth to arbitrary user\n\tDangerous calls:\n\t- [to.transfer(address(this).balance)](W5_EcrecoverInHelper.sol#L17)\n",
+        "first_markdown_element": "W5_EcrecoverInHelper.sol#L15-L18",
+        "id": "252375df91ceae089e28be7efc6592db510691b5d21a953fadacfb31ff1e5027",
+        "check": "arbitrary-send-eth",
+        "impact": "High",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#functions-that-send-ether-to-arbitrary-destinations"
+      }
+    ]
+  }
+}

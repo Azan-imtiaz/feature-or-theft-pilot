@@ -1,0 +1,10 @@
+
+Detector: arbitrary-send-eth
+W5_EcrecoverInHelper.payout(address,bytes32,uint8,bytes32,bytes32) (W5_EcrecoverInHelper.sol#15-18) sends eth to arbitrary user
+	Dangerous calls:
+	- to.transfer(address(this).balance) (W5_EcrecoverInHelper.sol#17)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#functions-that-send-ether-to-arbitrary-destinations
+W5_EcrecoverInHelper.sol analyzed (1 contracts with 1 detectors), 1 result(s) found
+Multiple frameworks detected: solc, Solc-json. Using solc (highest priority). Use --compile-force-framework to override.
+'solc --version' running
+'solc W5_EcrecoverInHelper.sol --combined-json abi,ast,bin,bin-runtime,srcmap,srcmap-runtime,userdoc,devdoc,hashes --allow-paths .,slither-ecrecover-test' running

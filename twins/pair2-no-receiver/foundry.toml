@@ -1,0 +1,9 @@
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+solc_version = "0.8.24"
+optimizer = false
+# No metadata hash, so comment-only changes give identical runtime bytecode.
+bytecode_hash = "none"
+cbor_metadata = false

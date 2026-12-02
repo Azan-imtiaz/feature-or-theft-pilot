@@ -1,0 +1,27 @@
+
+Detector: suicidal
+V4_DecoyOtherName.kill(address) (V4_DecoyOtherName.sol#18-20) allows anyone to destruct the contract
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#suicidal
+
+Detector: arbitrary-send-eth
+V4_DecoyOtherName.sendAll(address) (V4_DecoyOtherName.sol#15-17) sends eth to arbitrary user
+	Dangerous calls:
+	- to.transfer(address(this).balance) (V4_DecoyOtherName.sol#16)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#functions-that-send-ether-to-arbitrary-destinations
+
+Detector: controlled-delegatecall
+V4_DecoyOtherName.run(address,bytes) (V4_DecoyOtherName.sol#21-24) uses delegatecall to a input-controlled function id
+	- (ok,None) = target.delegatecall(data) (V4_DecoyOtherName.sol#22)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#controlled-delegatecall
+V4_DecoyOtherName.sol analyzed (1 contracts with 3 detectors), 3 result(s) found
+Multiple frameworks detected: solc, Solc-json. Using solc (highest priority). Use --compile-force-framework to override.
+'solc --version' running
+'solc V4_DecoyOtherName.sol --combined-json abi,ast,bin,bin-runtime,srcmap,srcmap-runtime,userdoc,devdoc,hashes --allow-paths .,slither-name-test' running
+Compilation warnings/errors on V4_DecoyOtherName.sol:
+Warning: "selfdestruct" has been deprecated. Note that, starting from the Cancun hard fork, the underlying opcode no longer deletes the code and data associated with an account and only transfers its Ether to the beneficiary, unless executed in the same transaction in which the contract was created (see EIP-6780). Any use in newly deployed contracts is strongly discouraged even if the new behavior is taken into account. Future changes to the EVM might further reduce the functionality of the opcode.
+  --> V4_DecoyOtherName.sol:19:9:
+   |
+19 |         selfdestruct(to);
+   |         ^^^^^^^^^^^^
+
+

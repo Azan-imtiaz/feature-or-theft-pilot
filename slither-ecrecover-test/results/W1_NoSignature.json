@@ -1,0 +1,137 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "payout",
+            "source_mapping": {
+              "start": 362,
+              "length": 96,
+              "filename_relative": "W1_NoSignature.sol",
+              "filename_absolute": "slither-ecrecover-test/W1_NoSignature.sol",
+              "filename_short": "W1_NoSignature.sol",
+              "is_dependency": false,
+              "lines": [
+                12,
+                13,
+                14
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "W1_NoSignature",
+                "source_mapping": {
+                  "start": 108,
+                  "length": 352,
+                  "filename_relative": "W1_NoSignature.sol",
+                  "filename_absolute": "slither-ecrecover-test/W1_NoSignature.sol",
+                  "filename_short": "W1_NoSignature.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "payout(address)"
+            }
+          },
+          {
+            "type": "node",
+            "name": "to.transfer(address(this).balance)",
+            "source_mapping": {
+              "start": 417,
+              "length": 34,
+              "filename_relative": "W1_NoSignature.sol",
+              "filename_absolute": "slither-ecrecover-test/W1_NoSignature.sol",
+              "filename_short": "W1_NoSignature.sol",
+              "is_dependency": false,
+              "lines": [
+                13
+              ],
+              "starting_column": 9,
+              "ending_column": 43
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "payout",
+                "source_mapping": {
+                  "start": 362,
+                  "length": 96,
+                  "filename_relative": "W1_NoSignature.sol",
+                  "filename_absolute": "slither-ecrecover-test/W1_NoSignature.sol",
+                  "filename_short": "W1_NoSignature.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    12,
+                    13,
+                    14
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "W1_NoSignature",
+                    "source_mapping": {
+                      "start": 108,
+                      "length": 352,
+                      "filename_relative": "W1_NoSignature.sol",
+                      "filename_absolute": "slither-ecrecover-test/W1_NoSignature.sol",
+                      "filename_short": "W1_NoSignature.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "payout(address)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "W1_NoSignature.payout(address) (W1_NoSignature.sol#12-14) sends eth to arbitrary user\n\tDangerous calls:\n\t- to.transfer(address(this).balance) (W1_NoSignature.sol#13)\n",
+        "markdown": "[W1_NoSignature.payout(address)](W1_NoSignature.sol#L12-L14) sends eth to arbitrary user\n\tDangerous calls:\n\t- [to.transfer(address(this).balance)](W1_NoSignature.sol#L13)\n",
+        "first_markdown_element": "W1_NoSignature.sol#L12-L14",
+        "id": "b2e0cc04386f91a2a2788597177a2ce8d88b610c98a0fca033e62ec54717774a",
+        "check": "arbitrary-send-eth",
+        "impact": "High",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#functions-that-send-ether-to-arbitrary-destinations"
+      }
+    ]
+  }
+}

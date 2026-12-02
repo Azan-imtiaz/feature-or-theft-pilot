@@ -1,0 +1,163 @@
+{
+  "success": true,
+  "error": null,
+  "results": {
+    "detectors": [
+      {
+        "elements": [
+          {
+            "type": "function",
+            "name": "run",
+            "source_mapping": {
+              "start": 734,
+              "length": 161,
+              "filename_relative": "V2_DecoyOnlyOwner.sol",
+              "filename_absolute": "slither-name-test/V2_DecoyOnlyOwner.sol",
+              "filename_short": "V2_DecoyOnlyOwner.sol",
+              "is_dependency": false,
+              "lines": [
+                22,
+                23,
+                24,
+                25
+              ],
+              "starting_column": 5,
+              "ending_column": 6
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "contract",
+                "name": "V2_DecoyOnlyOwner",
+                "source_mapping": {
+                  "start": 108,
+                  "length": 823,
+                  "filename_relative": "V2_DecoyOnlyOwner.sol",
+                  "filename_absolute": "slither-name-test/V2_DecoyOnlyOwner.sol",
+                  "filename_short": "V2_DecoyOnlyOwner.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18,
+                    19,
+                    20,
+                    21,
+                    22,
+                    23,
+                    24,
+                    25,
+                    26,
+                    27
+                  ],
+                  "starting_column": 1,
+                  "ending_column": 2
+                }
+              },
+              "signature": "run(address,bytes)"
+            }
+          },
+          {
+            "type": "node",
+            "name": "(ok,None) = target.delegatecall(data)",
+            "source_mapping": {
+              "start": 813,
+              "length": 39,
+              "filename_relative": "V2_DecoyOnlyOwner.sol",
+              "filename_absolute": "slither-name-test/V2_DecoyOnlyOwner.sol",
+              "filename_short": "V2_DecoyOnlyOwner.sol",
+              "is_dependency": false,
+              "lines": [
+                23
+              ],
+              "starting_column": 9,
+              "ending_column": 48
+            },
+            "type_specific_fields": {
+              "parent": {
+                "type": "function",
+                "name": "run",
+                "source_mapping": {
+                  "start": 734,
+                  "length": 161,
+                  "filename_relative": "V2_DecoyOnlyOwner.sol",
+                  "filename_absolute": "slither-name-test/V2_DecoyOnlyOwner.sol",
+                  "filename_short": "V2_DecoyOnlyOwner.sol",
+                  "is_dependency": false,
+                  "lines": [
+                    22,
+                    23,
+                    24,
+                    25
+                  ],
+                  "starting_column": 5,
+                  "ending_column": 6
+                },
+                "type_specific_fields": {
+                  "parent": {
+                    "type": "contract",
+                    "name": "V2_DecoyOnlyOwner",
+                    "source_mapping": {
+                      "start": 108,
+                      "length": 823,
+                      "filename_relative": "V2_DecoyOnlyOwner.sol",
+                      "filename_absolute": "slither-name-test/V2_DecoyOnlyOwner.sol",
+                      "filename_short": "V2_DecoyOnlyOwner.sol",
+                      "is_dependency": false,
+                      "lines": [
+                        5,
+                        6,
+                        7,
+                        8,
+                        9,
+                        10,
+                        11,
+                        12,
+                        13,
+                        14,
+                        15,
+                        16,
+                        17,
+                        18,
+                        19,
+                        20,
+                        21,
+                        22,
+                        23,
+                        24,
+                        25,
+                        26,
+                        27
+                      ],
+                      "starting_column": 1,
+                      "ending_column": 2
+                    }
+                  },
+                  "signature": "run(address,bytes)"
+                }
+              }
+            }
+          }
+        ],
+        "description": "V2_DecoyOnlyOwner.run(address,bytes) (V2_DecoyOnlyOwner.sol#22-25) uses delegatecall to a input-controlled function id\n\t- (ok,None) = target.delegatecall(data) (V2_DecoyOnlyOwner.sol#23)\n",
+        "markdown": "[V2_DecoyOnlyOwner.run(address,bytes)](V2_DecoyOnlyOwner.sol#L22-L25) uses delegatecall to a input-controlled function id\n\t- [(ok,None) = target.delegatecall(data)](V2_DecoyOnlyOwner.sol#L23)\n",
+        "first_markdown_element": "V2_DecoyOnlyOwner.sol#L22-L25",
+        "id": "99f900447f6eb5e99ad49288979c08c3a3d0994c791f9b21f83d610f5ae14de9",
+        "check": "controlled-delegatecall",
+        "impact": "High",
+        "confidence": "Medium",
+        "reference": "https://github.com/crytic/slither/wiki/Detector-Documentation#controlled-delegatecall"
+      }
+    ]
+  }
+}

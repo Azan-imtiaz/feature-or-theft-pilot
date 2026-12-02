@@ -1,0 +1,4 @@
+W2_IgnoredEcrecover.sol analyzed (1 contracts with 1 detectors), 0 result(s) found
+Multiple frameworks detected: solc, Solc-json. Using solc (highest priority). Use --compile-force-framework to override.
+'solc --version' running
+'solc W2_IgnoredEcrecover.sol --combined-json abi,ast,bin,bin-runtime,srcmap,srcmap-runtime,userdoc,devdoc,hashes --allow-paths .,slither-ecrecover-test' running

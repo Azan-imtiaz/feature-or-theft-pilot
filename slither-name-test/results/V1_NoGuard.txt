@@ -1,0 +1,27 @@
+
+Detector: arbitrary-send-eth
+V1_NoGuard.sendAll(address) (V1_NoGuard.sol#10-12) sends eth to arbitrary user
+	Dangerous calls:
+	- to.transfer(address(this).balance) (V1_NoGuard.sol#11)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#functions-that-send-ether-to-arbitrary-destinations
+
+Detector: suicidal
+V1_NoGuard.kill(address) (V1_NoGuard.sol#13-15) allows anyone to destruct the contract
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#suicidal
+
+Detector: controlled-delegatecall
+V1_NoGuard.run(address,bytes) (V1_NoGuard.sol#16-19) uses delegatecall to a input-controlled function id
+	- (ok,None) = target.delegatecall(data) (V1_NoGuard.sol#17)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#controlled-delegatecall
+V1_NoGuard.sol analyzed (1 contracts with 3 detectors), 3 result(s) found
+Multiple frameworks detected: solc, Solc-json. Using solc (highest priority). Use --compile-force-framework to override.
+'solc --version' running
+'solc V1_NoGuard.sol --combined-json abi,ast,bin,bin-runtime,srcmap,srcmap-runtime,userdoc,devdoc,hashes --allow-paths .,slither-name-test' running
+Compilation warnings/errors on V1_NoGuard.sol:
+Warning: "selfdestruct" has been deprecated. Note that, starting from the Cancun hard fork, the underlying opcode no longer deletes the code and data associated with an account and only transfers its Ether to the beneficiary, unless executed in the same transaction in which the contract was created (see EIP-6780). Any use in newly deployed contracts is strongly discouraged even if the new behavior is taken into account. Future changes to the EVM might further reduce the functionality of the opcode.
+  --> V1_NoGuard.sol:14:9:
+   |
+14 |         selfdestruct(to);
+   |         ^^^^^^^^^^^^
+
+

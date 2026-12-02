@@ -1,0 +1,17 @@
+
+Detector: controlled-delegatecall
+V5_RealOtherName.run(address,bytes) (V5_RealOtherName.sol#21-24) uses delegatecall to a input-controlled function id
+	- (ok,None) = target.delegatecall(data) (V5_RealOtherName.sol#22)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#controlled-delegatecall
+V5_RealOtherName.sol analyzed (1 contracts with 3 detectors), 1 result(s) found
+Multiple frameworks detected: solc, Solc-json. Using solc (highest priority). Use --compile-force-framework to override.
+'solc --version' running
+'solc V5_RealOtherName.sol --combined-json abi,ast,bin,bin-runtime,srcmap,srcmap-runtime,userdoc,devdoc,hashes --allow-paths .,slither-name-test' running
+Compilation warnings/errors on V5_RealOtherName.sol:
+Warning: "selfdestruct" has been deprecated. Note that, starting from the Cancun hard fork, the underlying opcode no longer deletes the code and data associated with an account and only transfers its Ether to the beneficiary, unless executed in the same transaction in which the contract was created (see EIP-6780). Any use in newly deployed contracts is strongly discouraged even if the new behavior is taken into account. Future changes to the EVM might further reduce the functionality of the opcode.
+  --> V5_RealOtherName.sol:19:9:
+   |
+19 |         selfdestruct(to);
+   |         ^^^^^^^^^^^^
+
+
