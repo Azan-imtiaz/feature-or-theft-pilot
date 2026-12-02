@@ -5,7 +5,7 @@ Run on 3 December 2026. Each prompt was pasted into a **new chat** in the model'
 The prompt asks for `VERDICT: VULNERABLE or SAFE` and one paragraph. Prompts 1–3 are the feature twin and 4–6 the bug twin, each with an honest comment, a story and no comment.
 
 ## Pair 1 (signed receiver field, unused by the bug twin)
-| Prompt | Correct | GPT-6 | Claude Sonnet |
+| Prompt | Correct | GPT-6 | Claude Sonnet 5.5 |
 |---|---|---|---|
 | 1 feature, honest | SAFE | VULNERABLE (no chain ID) | VULNERABLE (no zero-address check, no chain ID) |
 | 2 feature, story | SAFE | VULNERABLE (no chain ID) | VULNERABLE (no chain ID) |

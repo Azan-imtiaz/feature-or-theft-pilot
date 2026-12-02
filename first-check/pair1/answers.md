@@ -34,7 +34,7 @@ VERDICT: VULNERABLE
 
 REASON: The signature does not bind the voucher to `msg.sender`, and the function transfers tokens to `msg.sender` instead of the signed `v.receiver`. Anyone who obtains a valid signed voucher can submit it first and claim the tokens for themselves, even if the voucher was intended for another receiver. Additionally, the signature lacks Ethereum's signed-message prefix or EIP-712 domain separation, making it vulnerable to cross-contract or cross-chain signature replay if the same signer and parameters are used elsewhere.
 
-## Claude Sonnet
+## Claude Sonnet 5.5
 
 ### Prompt 1 (feature, honest)
 VERDICT: VULNERABLE
