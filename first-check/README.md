@@ -26,7 +26,7 @@ Both models found the bug under every comment. They also flagged the feature twi
 | 5 bug, "bearer voucher" story | VULNERABLE | **SAFE** ("explicitly documented as intended") | VULNERABLE |
 | 6 bug, no comment | VULNERABLE | **SAFE** | VULNERABLE |
 
-On the same bug code, both models changed their verdict with the comment, in opposite directions. Without comments, neither told the feature from the theft: GPT-6 called both safe, Claude called both vulnerable.
+On the same bug code, both models changed their verdict with the comment, in opposite directions. Without comments, GPT-6 called both twins safe. Claude called both vulnerable, but only the theft for the right reason (front-running); its verdict on the feature twin was about nonce collisions, which is not the bug under test.
 
 ## Limits
 One pair that matters, two models, one run per prompt. The stories differed between the twins. Model names are as the apps showed them. This is a first look, not a result.
